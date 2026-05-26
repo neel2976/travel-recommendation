@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WanderLust - Travel Recommendations</title>
+  <link rel="stylesheet" href="travel_recommendation.css" />
+</head>
+<body>
+
+  <!-- HOME PAGE -->
+  <div id="page-home">
+    <nav class="navbar">
+      <div class="nav-logo">🌍 WanderLust</div>
+      <div class="nav-links">
+        <a href="#" onclick="showPage('page-home')">Home</a>
+        <a href="#" onclick="showPage('page-about')">About Us</a>
+        <a href="#" onclick="showPage('page-contact')">Contact Us</a>
+      </div>
+      <div class="nav-search">
+        <input type="text" id="search-input" placeholder="Search beaches, temples, countries..." />
+        <button onclick="handleSearch()">Search</button>
+        <button onclick="clearResults()">Reset</button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Explore the World</h1>
+        <p>Discover amazing places — beaches, temples, and countries waiting for you.</p>
+      </div>
+    </section>
+
+    <section id="results" class="results-grid"></section>
+  </div>
+
+  <!-- ABOUT US PAGE -->
+  <div id="page-about" style="display:none;">
+    <nav class="navbar">
+      <div class="nav-logo">🌍 WanderLust</div>
+      <div class="nav-links">
+        <a href="#" onclick="showPage('page-home')">Home</a>
+        <a href="#" onclick="showPage('page-about')">About Us</a>
+        <a href="#" onclick="showPage('page-contact')">Contact Us</a>
+      </div>
+    </nav>
+
+    <section class="page-content">
+      <h2>About Us</h2>
+      <p>WanderLust is a travel recommendation platform dedicated to helping you discover the world's most breathtaking destinations.</p>
+
+      <div class="team">
+        <h3>Meet Our Team</h3>
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="avatar">👨‍💼</div>
+            <h4>Neel Shah</h4>
+            <p>Founder & CEO</p>
+          </div>
+          <div class="team-card">
+            <div class="avatar">👩‍💻</div>
+            <h4>Sara Patel</h4>
+            <p>Lead Developer</p>
+          </div>
+          <div class="team-card">
+            <div class="avatar">👨‍🎨</div>
+            <h4>Raj Mehta</h4>
+            <p>UI/UX Designer</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- CONTACT US PAGE -->
+  <div id="page-contact" style="display:none;">
+    <nav class="navbar">
+      <div class="nav-logo">🌍 WanderLust</div>
+      <div class="nav-links">
+        <a href="#" onclick="showPage('page-home')">Home</a>
+        <a href="#" onclick="showPage('page-about')">About Us</a>
+        <a href="#" onclick="showPage('page-contact')">Contact Us</a>
+      </div>
+    </nav>
+
+    <section class="page-content">
+      <h2>Contact Us</h2>
+      <p>Have questions? We'd love to hear from you!</p>
+
+      <div class="contact-form">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" id="contact-name" placeholder="Your name" />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="contact-email" placeholder="Your email" />
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="contact-message" rows="5" placeholder="Write your message here..."></textarea>
+        </div>
+        <button class="submit-btn" onclick="submitForm()">Submit</button>
+        <p id="form-success" style="display:none; color:green; margin-top:10px;">✅ Message sent!</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "beaches": [
+    {
+      "name": "Bali, Indonesia",
+      "imageUrl": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600",
+      "description": "A tropical paradise known for its stunning beaches, rice terraces, and vibrant culture.",
+      "timeZone": "Asia/Makassar"
+    },
+    {
+      "name": "Maldives",
+      "imageUrl": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600",
+      "description": "Crystal-clear waters and white sandy beaches make the Maldives a dream destination.",
+      "timeZone": "Indian/Maldives"
+    }
+  ],
+  "temples": [
+    {
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "https://images.unsplash.com/photo-1508193638397-1c4234db14d8?w=600",
+      "description": "The largest religious monument in the world, a masterpiece of Khmer architecture.",
+      "timeZone": "Asia/Phnom_Penh"
+    },
+    {
+      "name": "Senso-ji Temple, Tokyo",
+      "imageUrl": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600",
+      "description": "Tokyo's oldest and most significant Buddhist temple, located in Asakusa.",
+      "timeZone": "Asia/Tokyo"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Japan",
+      "imageUrl": "https://images.unsplash.com/photo-1492571350019-22de08371fd3?w=600",
+      "description": "A land of contrasts — ancient traditions meet futuristic cities in this stunning island nation.",
+      "timeZone": "Asia/Tokyo"
+    },
+    {
+      "name": "Italy",
+      "imageUrl": "https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?w=600",
+      "description": "Home to the Colosseum, Vatican, Amalfi Coast, and the world's finest cuisine.",
+      "timeZone": "Europe/Rome"
+    }
+  ]
+}
